@@ -56,6 +56,10 @@ In this section, the following goals were achieved:
   ## **Screenshots**##
 - ## ** Desktop view** ##
 /screenshot/desktop.png
+
+- ## **GitHub link
+- ## ** https://github.com/Platinumwts/WED.git
+
 ### **References**
    CSS Grid Layout: MDN Web Docs. (n.d.). *Grid Layout*. Retrieved from [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
    Flexbox Layout: MDN Web Docs. (n.d.). *Flexbox Layout*. Retrieved from [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout)
